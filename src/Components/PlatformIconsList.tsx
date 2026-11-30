@@ -1,3 +1,4 @@
+import { BsNintendoSwitch } from "react-icons/bs";
 import { HStack, Icon } from "@chakra-ui/react";
 import Platform from "../entities/Platform";
 import {
@@ -10,11 +11,10 @@ import {
 } from "react-icons/fa";
 import { MdPhoneIphone } from "react-icons/md";
 import {
-  SiNintendo,
   SiAtari,
   SiCommodore,
   SiSega,
-  SiD3Dotjs,
+  SiD3,
 } from "react-icons/si";
 import { BsGlobe, BsGeo } from "react-icons/bs";
 import { IconType } from "react-icons";
@@ -28,7 +28,7 @@ const IconMap: { [key: string]: IconType } = {
   playstation: FaPlaystation,
   xbox: FaXbox,
   xbox360: FaXbox,
-  nintendo: SiNintendo,
+  nintendo: BsNintendoSwitch,
   mac: FaApple,
   linux: FaLinux,
   ios: MdPhoneIphone,
@@ -36,7 +36,7 @@ const IconMap: { [key: string]: IconType } = {
   atari: SiAtari,
   commodore: SiCommodore,
   sega: SiSega,
-  "3do": SiD3Dotjs,
+  "3do": SiD3,
   "neo-geo": BsGeo,
   web: BsGlobe,
 };
