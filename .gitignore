@@ -24,3 +24,8 @@ dist-ssr
 *.sw?
 
 .vercel
+node_modules/
+dist/
+package-lock.json
+*.tsbuildinfo
+.env
